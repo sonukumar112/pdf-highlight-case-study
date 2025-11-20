@@ -54,6 +54,12 @@ body, html {
   color: #ff7f0e;
 }
 
+/* Blue color for page number labels */
+.page-label {
+  color: #0b5ed7;
+  font-weight: bold;
+}
+
 .loading, .error { 
   padding: 20px; 
   text-align: center; 

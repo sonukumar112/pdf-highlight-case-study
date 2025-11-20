@@ -9,15 +9,15 @@ export default function AnalysisPanel({ onReference3Click }) {
       </p>
       <h3>Findings:</h3>
       <p>
-        <strong>Page 3 — Highlights Q2 2025</strong><br />
+        <span className="page-label">Page 3</span> — Highlights Q2 2025<br />
         EBITDA increase (USD 2.3 bn vs USD 2.1 bn prior year) attributed to operational improvements; no mention of extraordinary or one-off items. <span className="ref">[1]</span>
       </p>
       <p>
-        <strong>Page 5 — Review Q2 2025</strong><br />
+        <span className="page-label">Page 5</span> — Review Q2 2025<br />
         EBITDA rise driven by higher revenue and cost control across all segments; no extraordinary gains or losses included. <span className="ref">[2]</span>
       </p>
       <p>
-        <strong>Page 15 — Condensed Income Statement</strong><br />
+        <span className="page-label">Page 15</span> — Condensed Income Statement<br />
         Gain on sale of non-current assets USD 25 m (vs USD 208 m prior year) reported separately below EBITDA; therefore, not part of EBITDA. <button type="button" className="ref-button" onClick={onReference3Click}>[3]</button>
       </p>
     </div>
