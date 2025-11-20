@@ -11,19 +11,13 @@ export default function App() {
     }
   };
 
-  const handleClearHighlight = () => {
-    if (pdfRef.current) {
-      pdfRef.current.clearHighlight();
-    }
-  };
-
   return (
     <div className="app-container">
       <div className="pdf-column">
         <PDFViewer ref={pdfRef} />
       </div>
       <div className="analysis-column">
-        <AnalysisPanel onReference3Click={handleHighlightReference3} onClearHighlight={handleClearHighlight} />
+        <AnalysisPanel onReference3Click={handleHighlightReference3} />
       </div>
     </div>
   );

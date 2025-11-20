@@ -1,6 +1,6 @@
 import React from 'react';
 
-export default function AnalysisPanel({ onReference3Click, onClearHighlight }) {
+export default function AnalysisPanel({ onReference3Click }) {
   return (
     <div className="analysis-panel">
       <h2>Analysis:</h2>
@@ -18,7 +18,7 @@ export default function AnalysisPanel({ onReference3Click, onClearHighlight }) {
       </p>
       <p>
         <strong>Page 15 — Condensed Income Statement</strong><br />
-        Gain on sale of non-current assets USD 25 m (vs USD 208 m prior year) reported separately below EBITDA; therefore, not part of EBITDA. <button type="button" className="ref-button" onClick={onReference3Click}>[3]</button> <button type="button" className="ref-button" style={{ marginLeft: '8px' }} onClick={onClearHighlight}>Clear</button>
+        Gain on sale of non-current assets USD 25 m (vs USD 208 m prior year) reported separately below EBITDA; therefore, not part of EBITDA. <button type="button" className="ref-button" onClick={onReference3Click}>[3]</button>
       </p>
     </div>
   );
